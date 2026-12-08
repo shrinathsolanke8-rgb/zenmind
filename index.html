@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#101827"><meta name="description" content="Your personal space for focus, meditation and rest.">
+<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-192.png"><link rel="stylesheet" href="style.css">
+<title>ZenMind</title>
+</head>
+<body>
+<header><div class="brand">☾ ZenMind</div><span class="tag">YOUR QUIET SPACE</span></header>
+<main>
+<section class="hero"><p class="eyebrow">TAKE A BREATH</p><h1>Find your<br><em>calm.</em></h1><p>A little space to reset, focus and rest.</p>
+<div class="mood"><label for="mood">How are you feeling today?</label><select id="mood"><option>Calm</option><option>Stressed</option><option>Tired</option><option>Happy</option><option>Unfocused</option></select></div></section>
+<section class="section"><div class="section-head"><h2>Sound spaces</h2><span>Choose your moment</span></div>
+<div class="tiles">
+<button class="tile" data-sound="focus"><b>◎</b><strong>Deep focus</strong><small>Steady tones for work</small></button>
+<button class="tile" data-sound="meditate"><b>☯</b><strong>Meditation</strong><small>Slow down and breathe</small></button>
+<button class="tile" data-sound="sleep"><b>☾</b><strong>Sleep</strong><small>Soft ambient noise</small></button>
+</div>
+<div class="player"><div><small id="now">NOT PLAYING</small><strong id="track">Choose a sound space</strong></div><button id="toggle" class="play">▶</button><button id="stop" class="stop">Stop</button></div>
+<p class="note">Use at a comfortable volume. These sounds are for relaxation and focus, not medical treatment.</p>
+</section>
+<section class="section chat"><div class="section-head"><h2>Zen companion</h2><span>Simple offline guide</span></div>
+<div id="messages" class="messages"><p class="bot">Hi! I'm here with you. Tell me what you need help with—relaxing, focusing, or winding down.</p></div>
+<form id="chatForm"><input id="chatInput" placeholder="Type a message..." autocomplete="off"><button>Send</button></form>
+</section>
+</main><footer>Made for your personal wellbeing · ZenMind</footer>
+<script src="app.js"></script>
+</body></html>
